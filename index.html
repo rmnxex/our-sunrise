@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060610">
+  <meta name="description" content="Watch an ASCII sunrise over the sea with waves, coastal wind, and birds.">
+  <title>Sunrise by the Sea</title>
+  <link rel="stylesheet" href="sunrise.css?v=2">
+  <script defer src="sunrise.js?v=4"></script>
+</head>
+<body>
+  <main aria-label="Sunrise by the Sea">
+    <canvas id="dawn" width="840" height="620" role="img"
+      aria-label="Two people sit on the shore as the sun rises above the sea and turns into a golden heart."></canvas>
+    <div class="controls" aria-label="Sunrise controls">
+      <button type="button" id="sound">Start sunrise with sound</button>
+      <button type="button" id="replay" hidden>Replay sunrise</button>
+    </div>
+    <audio id="beach" src="beach.mp3?v=2" preload="auto" loop></audio>
+    <noscript>The sunrise animation needs JavaScript.</noscript>
+  </main>
+</body>
+</html>
